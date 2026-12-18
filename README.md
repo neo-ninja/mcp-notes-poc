@@ -1,7 +1,5 @@
 # mcp-notes-poc
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/neo-ninja-mcp-notes-poc-jsr54e?v=fcdca37cbcf2b85e569327e5f366d707)](https://m8ven.ai/mcp/neo-ninja-mcp-notes-poc-jsr54e?s=readme)
-
 The smallest MCP setup that shows the whole loop: a server with the three primitives (tool, resource, prompt) and a hand-rolled client that lets you watch every hop between you, the model and the server.
 
 ```
